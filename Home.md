@@ -5,7 +5,7 @@ Welcome to the kaatopaikka wiki!
 ### YLOY
 | eka | toka | kolmas | neljäs |
 | :--: | :--: | :--: | :--: | :--: |
-| a | b |c | d |
+| a | b |c | [testi sivulle](Testeri) |
 | a | b |c | d |
 | a | b |c | d |
 | a | b |c | d |
