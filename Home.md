@@ -16,3 +16,6 @@ Welcome to the kaatopaikka wiki!
 Tänne kasataan satunnainen määrä erittäin arveluttavaa materiaalia kouluprojekteja varten.
 
 [Tästä toiselle sivulle](tokasivu)
+
+
+https://www.lucidchart.com/documents/view/357aea30-31c3-4086-bcf2-18dd12fce6ad
