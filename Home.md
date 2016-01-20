@@ -8,3 +8,5 @@ Welcome to the kaatopaikka wiki!
 *  YOL
 ![](https://openclipart.org/image/300px/svg_to_png/101869/Cat-001-Face-Cartoon-with-Santa-hat.png&disposition=attachment)
 Tänne kasataan satunnainen määrä erittäin arveluttavaa materiaalia kouluprojekteja varten.
+
+[Tästä toiselle sivulle](tokasivu)
