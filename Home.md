@@ -1,5 +1,8 @@
 Welcome to the kaatopaikka wiki!
 
-YOLYOYLOYLOYLYO
+# YOLY
+## OYLO
+### YLOY
+LYO
 
 Tänne kasataan satunnainen määrä erittäin arveluttavaa materiaalia kouluprojekteja varten.
