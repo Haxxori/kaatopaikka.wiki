@@ -5,5 +5,6 @@ Welcome to the kaatopaikka wiki!
 ### YLOY
 
 * LYO
+*  YOL
 
 Tänne kasataan satunnainen määrä erittäin arveluttavaa materiaalia kouluprojekteja varten.
