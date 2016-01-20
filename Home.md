@@ -3,6 +3,12 @@ Welcome to the kaatopaikka wiki!
 # YOLY
 ## OYLO
 ### YLOY
+| eka | toka | kolmas | neljäs |
+| :--: | :--: | :--: | :--: | :--: |
+| a | b |c | d |
+| a | b |c | d |
+| a | b |c | d |
+| a | b |c | d |
 
 * LYO
 *  YOL
